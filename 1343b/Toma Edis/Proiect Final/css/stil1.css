@@ -1,1 +1,47 @@
 
+.pista-animatie {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.animata {
+    width: 25%; 
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    animation: plimbareV1 8s linear infinite; 
+}
+
+.animata img {
+    width: 65px; 
+    height: auto;
+}
+.zona-logo {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.logo {
+    height: 120px; 
+    width: auto;
+    object-fit: contain;
+}
+
+@keyframes plimbareV1 {
+    0%    { left: 0%; }
+    12.5% { left: 18.75%; }
+    25%   { left: 37.5%; } 
+    37.5% { left: 56.25%; }  
+    50%   { left: 75%; }    
+    62.5% { left: 56.25%; } 
+    75%   { left: 37.5%; }  
+    87.5% { left: 18.75%; } 
+    100%  { left: 0%; }    
+}
